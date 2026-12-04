@@ -1,0 +1,14 @@
+{
+  "name": "inventario-aventurero-api",
+  "version": "1.0.0",
+  "description": "API REST para administrar el inventario de un aventurero",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
